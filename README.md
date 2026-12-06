@@ -4,15 +4,18 @@ Het programma is gecshreven in Arduino-C en getest op een ESP32 en ESP32-C3.
 Omdat ik gebruik maak van een eigen Home Automation systeem zijn de bestaande oplossingen die meestal via Home Assistant werken niet geschikt. Met deze interface kun je een Marstek accu eenvoudig met ieder EMS uitlezen en aansturen.
 
 Het programma heeft de volgende functionaliteiten:
-- communiceert met de Marstek over wifi / udp
-- via MQTT de accu besturen
-- iedere 30 seconden wordt de status over MQTT uitgezonden
+- Communiceert met de Marstek over wifi / udp
+- Communiceert met de buitenwereld via MQTT
+- Zend iedere 30 seconden de accu-status via MQTT
 - Webinterface, waarin de status wordt getoond
-- In de webinterface kan een dagprogramma worden opgegeven (gaat wat gemakkelijekr dan in de Marstek app)
+- Dagprogramma kan In de webinterface worden opgegeven (gaat wat gemakkelijker dan in de Marstek app)
 
 ## Webinterface
 
-![[Pasted image 20261130232812.png]]
+![aap]("Pasted_image_20261130232812.png")
+
+
+
 
 ## MQTT Command's
 
