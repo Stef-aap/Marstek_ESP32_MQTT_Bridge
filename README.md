@@ -12,7 +12,7 @@ Het programma heeft de volgende functionaliteiten:
 
 ## Webinterface
 
-![aap](Pasted_image_20261130232812.png)
+![WebInterface](Pasted_image_20261130232812.png)
 
 
 
@@ -25,16 +25,17 @@ Marstek/Load
 - { "Power":-300, "Duration":60 }       # negatef = ontladen
 Marstek/Set_Auto
 
-![beer](Pasted image 20261129230728.png)
+![MQTT Status](Pasted_image_20261129230728.png)
 
 
 ## Gebruik
 Programma wordt gecompileerd in Arduino.
 Het bestand Wifi_Settings.h bevat alle secrets, je kunt ze natuurlijk ook rechtstreeks in het hoofdprogramma invullen.
 
-![aapje]("Pasted image 20261206231413.png")
+![Secrets](Pasted_image_20261206231413.png)
 
 ## Contact
 Mocht je vragen en/of opmerkingen hebben, dan hoor ik dat graag
 Stef.Mientki@gmail.com
-![[Pasted image 20261206225628.png]]
+![email](Pasted_image_20261206225628.png)
+
