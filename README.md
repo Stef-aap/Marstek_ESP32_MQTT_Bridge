@@ -25,14 +25,14 @@ Marstek/Load
 - { "Power":-300, "Duration":60 }       # negatef = ontladen
 Marstek/Set_Auto
 
-![[Pasted image 20261129230728.png]]
+![beer](Pasted image 20261129230728.png)
 
 
 ## Gebruik
 Programma wordt gecompileerd in Arduino.
 Het bestand Wifi_Settings.h bevat alle secrets, je kunt ze natuurlijk ook rechtstreeks in het hoofdprogramma invullen.
 
-![[Pasted image 20261206231413.png]]
+![aapje]("Pasted image 20261206231413.png")
 
 ## Contact
 Mocht je vragen en/of opmerkingen hebben, dan hoor ik dat graag
