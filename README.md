@@ -12,7 +12,7 @@ Het programma heeft de volgende functionaliteiten:
 
 ## Webinterface
 
-![aap]("Pasted_image_20261130232812.png")
+![aap](Pasted_image_20261130232812.png)
 
 
 
